@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  我研究语言模型，猫负责代码审查。<br>
+  Turning caffeine into dev tools, and "no way this works" into "wait, it actually did."。<br>
   <sub>I study language models. The cat reviews my code.</sub>
 </p>
 
