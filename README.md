@@ -7,7 +7,7 @@
 
 <p align="center">
   Turning caffeine into dev tools, and "no way this works" into "wait, it actually did."。<br>
-  <sub>I study language models. The cat reviews my code.</sub>
+  
 </p>
 
 <p align="center">
